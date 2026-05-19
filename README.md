@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bloom Wallet — React App
 
 A modern React application for the Bloom Wallet landing page, converted from the original HTML/CSS/JavaScript implementation.
@@ -108,3 +109,6 @@ This project uses Vite for fast development and optimized production builds:
 ## License
 
 © 2025 Bloom Labs
+=======
+# bloom_wallet
+>>>>>>> 323d7fb73795f57eec7783e528a3d3b094c4bbe0
